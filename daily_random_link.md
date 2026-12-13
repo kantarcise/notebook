@@ -1,3 +1,3 @@
 Here is a random link from the repository:
 
-https://www.youtube.com/shorts/-h7dAolPkPc
+https://youtu.be/9ByjCwumwBM?t=1585
